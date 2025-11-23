@@ -28,7 +28,9 @@ defmodule PhoenixEcho.MixProject do
       {:phoenix, ">= 1.6.0"},
       {:phoenix_html, ">= 3.0.0"},
       {:jason, ">= 1.0.0"},
-      {:ex_doc, "~> 0.31", only: :dev, runtime: false}
+      {:ex_doc, "~> 0.31", only: :dev, runtime: false},
+      {:phoenix_live_view, "~> 1.0", only: :test},
+      {:floki, "~> 0.36", only: :test}
     ]
   end
 
@@ -38,7 +40,7 @@ defmodule PhoenixEcho.MixProject do
 
   defp package do
     [
-      maintainers: ["Your Name"],
+      maintainers: ["Moritz Reisinger"],
       licenses: ["MIT"],
       links: %{"GitHub" => @source_url},
       files: ~w(lib priv .formatter.exs mix.exs README.md LICENSE)
